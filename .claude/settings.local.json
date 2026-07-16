@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where python *)",
+      "Bash(where py *)",
+      "Bash(where python3 *)",
+      "Bash(./venv/Scripts/python.exe -c \"import urllib.request; print\\(urllib.request.urlopen\\('http://127.0.0.1:8001/'\\).read\\(\\).decode\\(\\)\\)\")",
+      "Bash(npm --version)",
+      "Bash(npm.cmd --version)",
+      "Bash(npm.cmd install *)",
+      "Bash(npm.cmd run *)",
+      "Bash(./venv/Scripts/python.exe -c ' *)",
+      "Bash(./start.bat)",
+      "Bash(echo.)",
+      "Bash(./venv/Scripts/python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8001)"
+    ]
+  }
+}
